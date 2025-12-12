@@ -219,7 +219,7 @@ export default function QuizPage() {
           </div>
 
           {/* Best of Luck Label */}
-          <div className="paw-label">Best of Luck! 🐾</div>
+          <div className="paw-label">Best of Luck!</div>
         </div>
       </div>
     </main>
